@@ -25,7 +25,7 @@ const Auth: React.FC = () => {
 
     return (
         <div className="flex items-center justify-center min-h-screen bg-white dark:bg-gray-900">
-            <div className="flex flex-col justify-center w-full max-w-md px-6 py-8">
+            <div className="flex flex-col justify-center w-full max-w-md px-6 pt-16">
                 {/* Logo */}
                 <div className="flex justify-center items-center mb-6">
                     <Image
